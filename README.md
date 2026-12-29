@@ -69,3 +69,35 @@ PROJECT/
 | **Auth** | JWT (JSON Web Tokens) + bcryptjs |
 | **Styling** | LUXEL Fashionware Theme (`#1cc3e3` Navbar, White Canvas, Black Typography) |
 
+---
+
+## 🚀 Quick Start Guide
+
+### 1. Install Dependencies
+From the project root:
+```bash
+# Install all dependencies (Client + Server)
+npm install
+```
+
+### 2. Run Application (Frontend + Backend)
+```bash
+npm run dev
+```
+* **Frontend Storefront:** http://localhost:5173 (or http://localhost:3000)
+* **Backend API:** http://localhost:5000 (Health: http://localhost:5000/health)
+
+### 3. MongoDB Database (Optional Seeding)
+MongoDB Mongoose models are located in `server/src/models/`.  
+To seed sample data directly into a local or Atlas MongoDB:
+```bash
+node database/mongo/seed-mongo.js
+```
+Pre-generated JSON collections are also available inside `database/mongo/` (`categories.json`, `products.json`, `users.json`).
+
+---
+
+## 🔑 Demo & Admin Credentials
+
+* **Admin 1:** `alisajid.tech@gmail.com` / `ali12345678`
+* **Admin 2:** `khanbhai@gmail.com` / `Password123!`
