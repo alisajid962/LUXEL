@@ -1,0 +1,66 @@
+name: LUXEL CI Quality Gate
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  server-tests:
+    name: Backend Unit & Supertest Integration Tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: server
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - run: npm ci --prefix ..
+      - run: npm run test:coverage
+      - uses: actions/upload-artifact@v4
+        with:
+          name: server-coverage-report
+          path: server/coverage
+
+  client-tests:
+    name: Frontend Vitest & RTL Unit Tests + Build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: client
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - run: npm ci --prefix ..
+      - run: npm run test:coverage
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: client-coverage-report
+          path: client/coverage
+
+  e2e-tests:
+    name: End-to-End Playwright Suite
+    needs: [server-tests, client-tests]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Start Backend & Frontend and Run Playwright E2E
+        run: |
+          node server/server.js &
+          npm run client &
+          npx wait-on http://localhost:3000 http://localhost:5000/health
+          npx playwright test

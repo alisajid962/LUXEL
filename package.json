@@ -1,0 +1,25 @@
+{
+  "name": "ai-ecommerce-platform",
+  "version": "1.0.0",
+  "description": "AI-Powered Fashion & Footwear E-Commerce Platform",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "client": "npm run dev --workspace=client",
+    "server": "npm run dev --workspace=server",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install:all": "npm install && cd ml-service && pip install -r requirements.txt"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "author": "Ali Sajid (SP24-BSE-040) & Shah Jalal (SP24-BSE-047)",
+  "license": "UNLICENSED"
+}

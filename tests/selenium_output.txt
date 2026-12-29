@@ -1,0 +1,15 @@
+$ python tests/selenium_tests.py
+
+test_01_register_new_customer (__main__.LuxelEcommerceTestSuite.test_01_register_new_customer)
+TC-01: Register a new customer account cleanly and log out to test Login next. ... ok
+test_02_login_customer (__main__.LuxelEcommerceTestSuite.test_02_login_customer)
+TC-02: Log in using the newly registered customer credentials. ... ok
+test_03_add_to_cart_and_place_order (__main__.LuxelEcommerceTestSuite.test_03_add_to_cart_and_place_order)
+TC-03: Add product to cart, complete multi-step checkout, and place an order. ... ok
+test_04_logout_customer (__main__.LuxelEcommerceTestSuite.test_04_logout_customer)
+TC-04: Log out from the authenticated customer session and verify session clearance. ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 28.896s
+
+OK

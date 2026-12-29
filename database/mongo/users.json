@@ -1,0 +1,23 @@
+[
+  {
+    "_id": { "$oid": "673100000000000000000011" },
+    "first_name": "Ali",
+    "last_name": "Sajid",
+    "email": "alisajid.tech@gmail.com",
+    "password_hash": "$2a$12$DaoesuTw6Us7ws6qsmJGLe1Bkr0qgLBvRnEdB4KR8lCY7UTOJ89lK",
+    "role": "admin",
+    "is_verified": true,
+    "is_active": true
+  },
+  {
+    "_id": { "$oid": "673100000000000000000012" },
+    "first_name": "Khan",
+    "last_name": "Bhai",
+    "email": "khanbhai@gmail.com",
+    "password_hash": "$2b$10$wT8B1cR0gHnF/M2fL7rVNuYI7kPnO3X1rP6kL0gBvY6Vl0UjX.2ey",
+    "role": "admin",
+    "is_verified": true,
+    "is_active": true
+  }
+]
+

@@ -1,0 +1,93 @@
+[
+  {
+    "_id": { "$oid": "673100000000000000000021" },
+    "title": "LUXEL Heavyweight Oversized Hoodie",
+    "slug": "luxel-heavyweight-oversized-hoodie",
+    "description": "Crafted from 480 GSM organic cotton french terry. Features double-layered hood, dropped shoulders, and ribbed cuffs for the ultimate relaxed luxury streetwear drape.",
+    "base_price": 4799,
+    "compare_price": 5999,
+    "category": { "$oid": "673100000000000000000001" },
+    "gender": "unisex",
+    "is_featured": true,
+    "is_active": true,
+    "images": [
+      {
+        "image_url": "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=80",
+        "alt_text": "LUXEL Oversized Hoodie Grey",
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      { "sku": "LX-HOH-GRY-M", "size": "M", "color": "Heather Grey", "color_code": "#9ca3af", "stock_quantity": 25 },
+      { "sku": "LX-HOH-GRY-L", "size": "L", "color": "Heather Grey", "color_code": "#9ca3af", "stock_quantity": 30 }
+    ]
+  },
+  {
+    "_id": { "$oid": "673100000000000000000022" },
+    "title": "LUXEL Tactical Cargo Pant",
+    "slug": "luxel-tactical-cargo-pant",
+    "description": "Ripstop water-resistant cotton-nylon blend with 8 functional pockets, adjustable toggle cuffs, and ergonomic knee darts for unrestricted movement.",
+    "base_price": 3899,
+    "compare_price": 4500,
+    "category": { "$oid": "673100000000000000000001" },
+    "gender": "men",
+    "is_featured": true,
+    "is_active": true,
+    "images": [
+      {
+        "image_url": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80",
+        "alt_text": "Tactical Cargo Pant",
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      { "sku": "LX-TCP-BLK-32", "size": "32", "color": "Matte Black", "color_code": "#18181b", "stock_quantity": 22 }
+    ]
+  },
+  {
+    "_id": { "$oid": "673100000000000000000023" },
+    "title": "LUXEL Velocity X Runner",
+    "slug": "luxel-velocity-x-runner",
+    "description": "Engineered with responsive nitrogen-infused foam and breathable engineered mesh, the Velocity X delivers unmatched cushioning and propulsion for high-mileage runs and street style.",
+    "base_price": 8499,
+    "compare_price": 11999,
+    "category": { "$oid": "673100000000000000000002" },
+    "gender": "unisex",
+    "is_featured": true,
+    "is_active": true,
+    "images": [
+      {
+        "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+        "alt_text": "Velocity X Runner Crimson",
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      { "sku": "LX-VXR-RED-41", "size": "41", "color": "Crimson Red", "color_code": "#dc2626", "stock_quantity": 25 },
+      { "sku": "LX-VXR-RED-42", "size": "42", "color": "Crimson Red", "color_code": "#dc2626", "stock_quantity": 30 }
+    ]
+  },
+  {
+    "_id": { "$oid": "673100000000000000000024" },
+    "title": "LUXEL Pulse Retro Streetwear Sneaker",
+    "slug": "luxel-pulse-retro-streetwear-sneaker",
+    "description": "A nostalgic tribute to 90s streetwear culture with modern comfort. Features chunky silhouette, premium suede overlays, and an impact-absorbing EVA midsole.",
+    "base_price": 6999,
+    "compare_price": 8999,
+    "category": { "$oid": "673100000000000000000002" },
+    "gender": "unisex",
+    "is_featured": true,
+    "is_active": true,
+    "images": [
+      {
+        "image_url": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80",
+        "alt_text": "LUXEL Pulse Retro Sneaker",
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      { "sku": "LX-PR9-WHT-41", "size": "41", "color": "Vintage White", "color_code": "#f8fafc", "stock_quantity": 20 }
+    ]
+  }
+]
+
